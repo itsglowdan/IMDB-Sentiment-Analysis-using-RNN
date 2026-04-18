@@ -39,7 +39,7 @@ I used a simple RNN built with PyTorch:
 ### Training Loss
 The plot below shows how the training loss decreased over epochs, indicating the model was learning.
 
-![Training Loss](training_loss.png)
+![Training Loss](Training_loss.png)
 
 ## Tools Used
 - Python 3
